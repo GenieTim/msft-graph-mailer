@@ -69,16 +69,16 @@
         },
         {
             "name": "composer/semver",
-            "version": "3.6.0",
+            "version": "3.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/semver.git",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf"
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/semver/zipball/d92543b7ede9c4ec6b59853cefb061e39866d2cf",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf",
+                "url": "https://api.github.com/repos/composer/semver/zipball/b3f93f75858c53e9f064d1eacc6a8a00949ea643",
+                "reference": "b3f93f75858c53e9f064d1eacc6a8a00949ea643",
                 "shasum": ""
             },
             "require": {
@@ -130,7 +130,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/semver/issues",
-                "source": "https://github.com/composer/semver/tree/3.6.0"
+                "source": "https://github.com/composer/semver/tree/3.6.2"
             },
             "funding": [
                 {
@@ -142,8 +142,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-29T09:13:34+00:00",
-            "published-time": "2026-10-29T09:14:11+00:00"
+            "time": "2026-12-15T21:34:37+00:00",
+            "published-time": "2026-12-15T21:35:17+00:00"
         },
         {
             "name": "doctrine/annotations",
@@ -369,16 +369,16 @@
         },
         {
             "name": "firebase/php-jwt",
-            "version": "v7.3.0",
+            "version": "v7.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/php-jwt.git",
-                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3"
+                "reference": "3fa0862d301f0a84395ae359332315206ae64bf3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/80013d089d8de1b69c8cf4b495d44c11738d8ef3",
-                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3",
+                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/3fa0862d301f0a84395ae359332315206ae64bf3",
+                "reference": "3fa0862d301f0a84395ae359332315206ae64bf3",
                 "shasum": ""
             },
             "require": {
@@ -437,29 +437,29 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/php-jwt/issues",
-                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.0"
+                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.1"
             },
-            "time": "2026-12-09T00:57:42+00:00",
-            "published-time": "2026-12-09T01:22:25+00:00"
+            "time": "2026-12-16T02:48:32+00:00",
+            "published-time": "2026-12-16T02:57:56+00:00"
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.18.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
-                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^2.6.2",
-                "guzzlehttp/psr7": "^2.13.7",
+                "guzzlehttp/psr7": "^2.13.8",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -552,7 +552,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.18.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -568,8 +568,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T17:25:01+00:00",
-            "published-time": "2026-12-10T17:25:51+00:00"
+            "time": "2026-12-17T00:46:39+00:00",
+            "published-time": "2026-12-17T00:47:48+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -658,16 +658,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.7",
+            "version": "2.13.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
+                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/efbd6638fa19e42cefbe89ed4f3467ed473991bb",
-                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
+                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
                 "shasum": ""
             },
             "require": {
@@ -757,7 +757,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.7"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.8"
             },
             "funding": [
                 {
@@ -773,8 +773,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-06T00:13:21+00:00",
-            "published-time": "2026-12-06T00:14:32+00:00"
+            "time": "2026-12-15T23:17:28+00:00",
+            "published-time": "2026-12-15T23:18:08+00:00"
         },
         {
             "name": "league/oauth2-client",
@@ -1361,16 +1361,16 @@
         },
         {
             "name": "open-telemetry/api",
-            "version": "1.13.0",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/api.git",
-                "reference": "2dace793114f43ce879c15cbbd34411add11272d"
+                "reference": "e42f595438fee20ab1a8db97982d399093a5bd21"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/2dace793114f43ce879c15cbbd34411add11272d",
-                "reference": "2dace793114f43ce879c15cbbd34411add11272d",
+                "url": "https://api.github.com/repos/opentelemetry-php/api/zipball/e42f595438fee20ab1a8db97982d399093a5bd21",
+                "reference": "e42f595438fee20ab1a8db97982d399093a5bd21",
                 "shasum": ""
             },
             "require": {
@@ -1397,7 +1397,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "1.13.x-dev"
+                    "dev-main": "1.14.x-dev"
                 }
             },
             "autoload": {
@@ -1434,8 +1434,8 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-11-26T01:07:02+00:00",
-            "published-time": "2026-11-26T01:12:13+00:00"
+            "time": "2026-12-17T22:27:21+00:00",
+            "published-time": "2026-12-17T22:41:47+00:00"
         },
         {
             "name": "open-telemetry/context",
@@ -1498,22 +1498,22 @@
         },
         {
             "name": "open-telemetry/sdk",
-            "version": "1.19.0",
+            "version": "1.20.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/sdk.git",
-                "reference": "39370f4fd2a5e567bd1742923bfeb408b29b0bc5"
+                "reference": "19eb6221478c2555b2a5642cf6ded826ea997d0d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/sdk/zipball/39370f4fd2a5e567bd1742923bfeb408b29b0bc5",
-                "reference": "39370f4fd2a5e567bd1742923bfeb408b29b0bc5",
+                "url": "https://api.github.com/repos/opentelemetry-php/sdk/zipball/19eb6221478c2555b2a5642cf6ded826ea997d0d",
+                "reference": "19eb6221478c2555b2a5642cf6ded826ea997d0d",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "nyholm/psr7-server": "^1.1",
-                "open-telemetry/api": "^1.11",
+                "open-telemetry/api": "^1.14",
                 "open-telemetry/context": "^1.4",
                 "open-telemetry/sem-conv": "^1.45.0",
                 "php": "^8.2",
@@ -1555,7 +1555,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "1.19.x-dev"
+                    "dev-main": "1.20.x-dev"
                 }
             },
             "autoload": {
@@ -1595,21 +1595,21 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-12-04T01:41:45+00:00",
-            "published-time": "2026-12-04T01:55:16+00:00"
+            "time": "2026-12-17T22:27:21+00:00",
+            "published-time": "2026-12-17T22:41:48+00:00"
         },
         {
             "name": "open-telemetry/sem-conv",
-            "version": "1.45.1",
+            "version": "1.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opentelemetry-php/sem-conv.git",
-                "reference": "3d11ab7259c04b3622be7b3d17b15f6ce8f8956d"
+                "reference": "c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opentelemetry-php/sem-conv/zipball/3d11ab7259c04b3622be7b3d17b15f6ce8f8956d",
-                "reference": "3d11ab7259c04b3622be7b3d17b15f6ce8f8956d",
+                "url": "https://api.github.com/repos/opentelemetry-php/sem-conv/zipball/c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0",
+                "reference": "c0df07744b8c1f90bc25eb5b4b75515d0c3c07d0",
                 "shasum": ""
             },
             "require": {
@@ -1653,8 +1653,8 @@
                 "issues": "https://github.com/open-telemetry/opentelemetry-php/issues",
                 "source": "https://github.com/open-telemetry/opentelemetry-php"
             },
-            "time": "2026-11-26T01:07:02+00:00",
-            "published-time": "2026-11-26T01:12:12+00:00"
+            "time": "2026-12-17T22:27:21+00:00",
+            "published-time": "2026-12-17T22:41:53+00:00"
         },
         {
             "name": "paragonie/random_compat",
@@ -2695,16 +2695,16 @@
         },
         {
             "name": "symfony/mailer",
-            "version": "v8.2.1",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mailer.git",
-                "reference": "e83b89acfc4caf113920f7df11fbef7c80b921ae"
+                "reference": "68bb6caafe6257b120ac6d725fb05e1d564f6fd5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mailer/zipball/e83b89acfc4caf113920f7df11fbef7c80b921ae",
-                "reference": "e83b89acfc4caf113920f7df11fbef7c80b921ae",
+                "url": "https://api.github.com/repos/symfony/mailer/zipball/68bb6caafe6257b120ac6d725fb05e1d564f6fd5",
+                "reference": "68bb6caafe6257b120ac6d725fb05e1d564f6fd5",
                 "shasum": ""
             },
             "require": {
@@ -2729,6 +2729,7 @@
                 "symfony/console": "^8.2",
                 "symfony/dependency-injection": "^8.2",
                 "symfony/http-client": "^7.4|^8.0",
+                "symfony/http-kernel": "^7.4|^8.0",
                 "symfony/messenger": "^7.4|^8.0",
                 "symfony/process": "^7.4|^8.0",
                 "symfony/rate-limiter": "^7.4|^8.0",
@@ -2761,7 +2762,7 @@
             "description": "Helps sending emails",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/mailer/tree/v8.2.1"
+                "source": "https://github.com/symfony/mailer/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -2781,21 +2782,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T11:05:09+00:00",
-            "published-time": "2026-12-10T12:18:42+00:00"
+            "time": "2026-12-15T18:50:07+00:00",
+            "published-time": "2026-12-16T08:38:30+00:00"
         },
         {
             "name": "symfony/mime",
-            "version": "v8.2.1",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mime.git",
-                "reference": "aac301a6dec12979b3165fa7586059c6e664d2a0"
+                "reference": "22111da90250ee557ebd67161ae7e66cb7b95f90"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mime/zipball/aac301a6dec12979b3165fa7586059c6e664d2a0",
-                "reference": "aac301a6dec12979b3165fa7586059c6e664d2a0",
+                "url": "https://api.github.com/repos/symfony/mime/zipball/22111da90250ee557ebd67161ae7e66cb7b95f90",
+                "reference": "22111da90250ee557ebd67161ae7e66cb7b95f90",
                 "shasum": ""
             },
             "require": {
@@ -2855,7 +2856,7 @@
                 "mime-type"
             ],
             "support": {
-                "source": "https://github.com/symfony/mime/tree/v8.2.1"
+                "source": "https://github.com/symfony/mime/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -2875,8 +2876,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T11:05:09+00:00",
-            "published-time": "2026-12-10T12:19:58+00:00"
+            "time": "2026-12-16T07:35:04+00:00",
+            "published-time": "2026-12-16T08:39:23+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -3368,16 +3369,16 @@
     "packages-dev": [
         {
             "name": "symfony/http-client",
-            "version": "v8.2.1",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-client.git",
-                "reference": "8ee2ae4e6890d6ae90539dcb75033c6a5fdc2360"
+                "reference": "76286980ba2eb91cff4e7de054ddcae2de9bbf50"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-client/zipball/8ee2ae4e6890d6ae90539dcb75033c6a5fdc2360",
-                "reference": "8ee2ae4e6890d6ae90539dcb75033c6a5fdc2360",
+                "url": "https://api.github.com/repos/symfony/http-client/zipball/76286980ba2eb91cff4e7de054ddcae2de9bbf50",
+                "reference": "76286980ba2eb91cff4e7de054ddcae2de9bbf50",
                 "shasum": ""
             },
             "require": {
@@ -3405,6 +3406,7 @@
                 "amphp/http-tunnel": "^2.0",
                 "amphp/socket": "^2.3.1",
                 "guzzlehttp/guzzle": "^7.10|^8.0",
+                "kelunik/certificate": "^1.1.3",
                 "nyholm/psr7": "^1.0",
                 "php-http/httplug": "^1.0|^2.0",
                 "psr/http-client": "^1.0",
@@ -3448,7 +3450,7 @@
                 "http"
             ],
             "support": {
-                "source": "https://github.com/symfony/http-client/tree/v8.2.1"
+                "source": "https://github.com/symfony/http-client/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -3468,8 +3470,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T08:10:15+00:00",
-            "published-time": "2026-12-10T12:17:58+00:00"
+            "time": "2026-12-16T07:35:04+00:00",
+            "published-time": "2026-12-16T08:38:23+00:00"
         },
         {
             "name": "symfony/http-client-contracts",
@@ -3556,16 +3558,16 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "13.3.26",
+            "version": "13.3.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ecsphp/ecs.git",
-                "reference": "467111eb0caee0b80167c75a4aef167c11c51b66"
+                "reference": "1376e3fec2ffa10083f586b2dd21ccc94c31d61a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/467111eb0caee0b80167c75a4aef167c11c51b66",
-                "reference": "467111eb0caee0b80167c75a4aef167c11c51b66",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/1376e3fec2ffa10083f586b2dd21ccc94c31d61a",
+                "reference": "1376e3fec2ffa10083f586b2dd21ccc94c31d61a",
                 "shasum": ""
             },
             "require": {
@@ -3598,10 +3600,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ecsphp/ecs/issues",
-                "source": "https://github.com/ecsphp/ecs/tree/13.3.26"
+                "source": "https://github.com/ecsphp/ecs/tree/13.3.27"
             },
-            "time": "2026-12-11T20:52:14+00:00",
-            "published-time": "2026-12-11T20:52:22+00:00"
+            "time": "2026-12-18T13:22:17+00:00",
+            "published-time": "2026-12-18T13:22:25+00:00"
         }
     ],
     "aliases": [],
