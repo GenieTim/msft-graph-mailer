@@ -5,7 +5,7 @@
     "require": {
         "symfony/mailer": "^6.4|^7.0|^8.0",
         "microsoft/kiota-authentication-phpleague": "^1.0|^2.0",
-        "microsoft/microsoft-graph": "^2.2"
+        "microsoft/microsoft-graph": "^2.2 || ^3.0"
     },
     "require-dev": {
         "symplify/easy-coding-standard": "^13.0.4",
