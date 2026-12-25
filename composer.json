@@ -9,7 +9,8 @@
     },
     "require-dev": {
         "symplify/easy-coding-standard": "^13.0.4",
-        "symfony/http-client": "^6.4|^7.0|^8.0"
+        "symfony/http-client": "^6.4|^7.0|^8.0",
+        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.5"
     },
     "license": "MIT",
     "autoload": {
